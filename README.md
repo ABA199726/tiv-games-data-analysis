@@ -1,4 +1,4 @@
-**Researcher:** ABA Aondofa JESSE | JOSTUM 2023 | Department: Mathematics Education | Statistics/Computer Science Education
+**Researcher:** ABA Aondofa JESSE | JOSTUM 2023 | Department: Mathematics Education | BSc (Ed) Statistics/Computer Science Education
 **Co-published with:** Dr ABAH Joshua Abah, Department of Mathematics Education, JOSTUM,
 
 # 🎮 Tiv Indigenous Games - Data Analysis
