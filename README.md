@@ -1,9 +1,8 @@
+**Researcher:** ABA Aondofa JESSE | JOSTUM 2023 | Department: Mathematics Education | Statistics/Computer Science Education
+**Co-published with:** Dr ABAH Joshua Abah, Department of Mathematics Education, JOSTUM,
 
 # 🎮 Tiv Indigenous Games - Data Analysis
 ## SHIVA (Probability) & UYER-VER (Hide and Seek)
-
-**Researcher:** ABA Aondofa JESSE | JOSTUM 2023 | Mathematical Sciences (Statistics)
-**Co-published with:** Dr ABAH Joshua Abah, Department of Mathematics, JOSTUM
 **Field Location:** Akor Village, Guma LGA, Benue State, Nigeria
 **Status:** Data Analyst | Abuja, Nigeria | EU Blue Card Germany Candidate
 
